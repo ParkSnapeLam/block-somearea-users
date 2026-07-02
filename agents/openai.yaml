@@ -1,0 +1,4 @@
+interface:
+  display_name: "Block Some Area Users"
+  short_description: "Block countries or regions with verified fallback controls."
+  default_prompt: "Use $block-somearea-users to block visitors from India on my Cloudflare-hosted site and produce a test report."
